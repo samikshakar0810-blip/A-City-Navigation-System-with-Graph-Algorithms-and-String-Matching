@@ -1,0 +1,67 @@
+{
+  "locations": [
+    "Central Station",
+    "City Hospital",
+    "University",
+    "Riverside Park",
+    "Shopping Mall",
+    "Airport",
+    "Old Town"
+  ],
+  "roads": [
+    {
+      "start": "Central Station",
+      "end": "City Hospital",
+      "distance": 3.2,
+      "travel_time": 9
+    },
+    {
+      "start": "Central Station",
+      "end": "University",
+      "distance": 2.5,
+      "travel_time": 8
+    },
+    {
+      "start": "University",
+      "end": "City Hospital",
+      "distance": 2.0,
+      "travel_time": 6
+    },
+    {
+      "start": "University",
+      "end": "Riverside Park",
+      "distance": 1.8,
+      "travel_time": 5
+    },
+    {
+      "start": "City Hospital",
+      "end": "Shopping Mall",
+      "distance": 2.4,
+      "travel_time": 7
+    },
+    {
+      "start": "Riverside Park",
+      "end": "Shopping Mall",
+      "distance": 3.0,
+      "travel_time": 8
+    },
+    {
+      "start": "Shopping Mall",
+      "end": "Airport",
+      "distance": 8.5,
+      "travel_time": 18
+    },
+    {
+      "start": "Central Station",
+      "end": "Old Town",
+      "distance": 1.4,
+      "travel_time": 5
+    },
+    {
+      "start": "Old Town",
+      "end": "Airport",
+      "distance": 10.0,
+      "travel_time": 20
+    }
+  ]
+}
